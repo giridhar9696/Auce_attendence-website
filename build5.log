@@ -1,0 +1,23 @@
+
+> temp-app@0.1.0 build
+> next build
+
+  ▲ Next.js 14.2.35
+  - Environments: .env.local
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+Failed to compile.
+
+./app/cr/ClientCRDashboard.tsx:143:45
+Type error: Property 'split' does not exist on type '{}'.
+
+[0m [90m 141 |[39m                   {lockedByCR [33m?[39m ([0m
+[0m [90m 142 |[39m                     [33m<[39m[33mspan[39m className[33m=[39m[32m"bg-gray-200 text-gray-600 px-2 py-1 rounded text-[10px] font-medium whitespace-nowrap ml-2"[39m[33m>[39m[0m
+[0m[31m[1m>[22m[39m[90m 143 |[39m                       [33mLocked[39m by {lockedByCR[33m.[39msplit([32m' '[39m)[[35m0[39m]}[0m
+[0m [90m     |[39m                                             [31m[1m^[22m[39m[0m
+[0m [90m 144 |[39m                     [33m<[39m[33m/[39m[33mspan[39m[33m>[39m[0m
+[0m [90m 145 |[39m                   ) [33m:[39m ([0m
+[0m [90m 146 |[39m                     [33m<[39m[33mspan[39m className[33m=[39m[32m"text-gray-400 text-xs font-mono bg-gray-100 px-2 py-1 rounded border"[39m[33m>[39m{subject[33m.[39mcode}[33m<[39m[33m/[39m[33mspan[39m[33m>[39m[0m
+Next.js build worker exited with code: 1 and signal: null

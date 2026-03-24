@@ -1,0 +1,49 @@
+
+> temp-app@0.1.0 build
+> next build
+
+  ▲ Next.js 14.2.35
+  - Environments: .env.local
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/22) ...
+   Generating static pages (5/22) 
+   Generating static pages (10/22) 
+   Generating static pages (16/22) 
+ ✓ Generating static pages (22/22)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+┌ ○ /                                    1.58 kB         129 kB
+├ ○ /_not-found                          873 B          88.2 kB
+├ ƒ /admin                               114 kB          307 kB
+├ ƒ /admin/cr-assignment                 1.61 kB        97.7 kB
+├ ƒ /api/attendance/edit                 0 B                0 B
+├ ƒ /api/attendance/mark                 0 B                0 B
+├ ƒ /api/auth/hint                       0 B                0 B
+├ ƒ /api/auth/login                      0 B                0 B
+├ ƒ /api/export/excel                    0 B                0 B
+├ ƒ /api/export/pdf                      0 B                0 B
+├ ƒ /api/notifications/notify            0 B                0 B
+├ ƒ /api/notifications/subscribe         0 B                0 B
+├ ƒ /api/sessions/create                 0 B                0 B
+├ ƒ /api/sessions/delete                 0 B                0 B
+├ ƒ /api/students/assign-cr              0 B                0 B
+├ ƒ /api/students/upload                 0 B                0 B
+├ ƒ /cr                                  3.18 kB         196 kB
+├ ƒ /cr/attendance/[id]                  2.61 kB        98.7 kB
+├ ƒ /cr/export                           1.43 kB        97.5 kB
+└ ƒ /dashboard                           2.51 kB         187 kB
++ First Load JS shared by all            87.3 kB
+  ├ chunks/117-4f5b424f20efdcae.js       31.7 kB
+  ├ chunks/fd9d1056-b11b2651f33aae7f.js  53.6 kB
+  └ other shared chunks (total)          1.95 kB
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

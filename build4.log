@@ -1,0 +1,23 @@
+
+> temp-app@0.1.0 build
+> next build
+
+  ▲ Next.js 14.2.35
+  - Environments: .env.local
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+Failed to compile.
+
+./app/api/notifications/notify/route.ts:72:39
+Type error: Cannot find name 'error'. Did you mean 'Error'?
+
+[0m [90m 70 |[39m     [36mreturn[39m [33mNextResponse[39m[33m.[39mjson({ success[33m:[39m [36mtrue[39m })[33m;[39m[0m
+[0m [90m 71 |[39m   } [36mcatch[39m {[0m
+[0m[31m[1m>[22m[39m[90m 72 |[39m     [36mreturn[39m [33mNextResponse[39m[33m.[39mjson({ error[33m:[39m error[33m.[39mmessage }[33m,[39m { status[33m:[39m [35m500[39m })[33m;[39m[0m
+[0m [90m    |[39m                                       [31m[1m^[22m[39m[0m
+[0m [90m 73 |[39m   }[0m
+[0m [90m 74 |[39m }[0m
+[0m [90m 75 |[39m[0m
+Next.js build worker exited with code: 1 and signal: null
